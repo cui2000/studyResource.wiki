@@ -1,7 +1,3 @@
 Welcome to the studyResource wiki!
-# GitHub上那些值得一试的JAVA开源库
-https://www.jianshu.com/p/ad40e6dd3789
-# Java资源大全中文版
-https://www.cnblogs.com/bymax/p/6131001.html#development
-# awesome-java 
-https://github.com/akullpp/awesome-java
+# JAVA
+https://github.com/cui2000/studyResource/wiki/JAVA
