@@ -4,3 +4,5 @@ https://www.jianshu.com/p/ad40e6dd3789
 https://www.cnblogs.com/bymax/p/6131001.html#development
 # awesome-java 
 https://github.com/akullpp/awesome-java
+# 99-problems
+https://github.com/shekhargulati/99-problems
