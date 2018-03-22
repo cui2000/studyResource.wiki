@@ -1,0 +1,1 @@
+union得到的结果会去重，union all不会
